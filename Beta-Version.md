@@ -1,13 +1,15 @@
+# Beta Version
+
 If you're feeling brave, I also have a beta version, often with new features or code changes that needs testing. There are different methods of updating, based on the platform that you are running Homebridge on, or if you are using HOOBS.
 
 There is no need to uninstall your current version of the plugin for any of these platforms.
 
 The current versions of the plugin are:
 
-[![npm](https://img.shields.io/npm/v/homebridge-xfinityhome/latest?label=latest)](https://www.npmjs.com/package/homebridge-xfinityhome) 
+[![npm](https://img.shields.io/npm/v/homebridge-xfinityhome/latest?label=latest)](https://www.npmjs.com/package/homebridge-xfinityhome)
 [![npm](https://img.shields.io/npm/v/homebridge-xfinityhome/beta?label=beta)](https://www.npmjs.com/package/homebridge-xfinityhome)  
 
-### Homebridge (UI)
+## Homebridge (UI)
 
 You can use the 'Install Previous Version' feature to install a beta version.
 
@@ -15,7 +17,7 @@ You can use the 'Install Previous Version' feature to install a beta version.
 
 This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
 
-### Homebridge (Docker)
+## Homebridge (Docker)
 
 If Homebridge is installed using Docker use the following commands.
 
@@ -31,11 +33,11 @@ To revert back to the latest stable version:
 docker exec <container-name> npm install homebridge-xfinityhome@latest
 ```
 
-### Homebridge (CLI)
+## Homebridge (CLI)
 
 These commands will only work if you are using a platform that installs plugins globally.
 
-To install the beta, run the following command in your Homebridge terminal. 
+To install the beta, run the following command in your Homebridge terminal.
 
 ```bash
 sudo npm install homebridge-xfinityhome@beta -g
@@ -49,7 +51,7 @@ sudo npm install homebridge-xfinityhome@latest -g
 
 You will need to restart Homebridge each time you change the version of the plugin.
 
-### HOOBS 4
+## HOOBS 4
 
 1. Go to the plugin page in the HOOBS UI and click on the 'Versions' tab
 2. In the 'Tags' section, click on the download icon next to the version with `beta` on the right-hand side
@@ -57,5 +59,6 @@ You will need to restart Homebridge each time you change the version of the plug
 4. The UI will prompt you to select a bridge for the installation, choose your existing Xfinity Home bridge
 5. The bridge will automatically restart and you can verify the plugin version in the startup logs
 
-## Feedback
+### Feedback
+
 If you experience an issue with the beta package then do create an issue on GitHub and mention that you are using the beta 😄.
